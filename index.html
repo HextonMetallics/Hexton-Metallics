@@ -1,1 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hexton Metallics | Advanced Metal Refinery & Tech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #fafafa; scroll-behavior: smooth; }
+        .hero-gradient { background: radial-gradient(circle at center, #1a1a1a 0%, #050505 100%); }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .accent-blue { color: #3b82f6; }
+        .bg-accent { background-color: #3b82f6; }
+        section { min-height: 80vh; padding: 120px 20px; border-bottom: 1px solid #111; }
+    </style>
+</head>
+<body>
 
+    <nav class="fixed top-0 w-full glass z-50 py-4 px-8 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tighter">HEXTON <span class="accent-blue">METALLICS</span></div>
+        <div class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-semibold">
+            <a href="#home" class="hover:text-blue-500 transition">Home</a>
+            <a href="#about" class="hover:text-blue-500 transition">About</a>
+            <a href="#services" class="hover:text-blue-500 transition">Services</a>
+            <a href="#products" class="hover:text-blue-500 transition">Products</a>
+            <a href="#process" class="hover:text-blue-500 transition">Process</a>
+            <a href="#contact" class="hover:text-blue-500 transition">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-gradient flex flex-col justify-center items-center text-center">
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">Refining the Future of <br><span class="accent-blue">Industrial Materials</span></h1>
+        <p class="text-gray-400 max-w-2xl text-lg mb-10">High-purity ore processing, advanced alloy engineering, and specialized metal production for 21st-century technologies.</p>
+        <a href="#services" class="bg-accent px-10 py-4 text-sm font-bold uppercase tracking-widest hover:bg-blue-700 transition">Explore Capabilities</a>
+    </section>
+
+    <section id="about" class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h2 class="text-3xl font-bold mb-6 uppercase tracking-tighter italic border-l-4 border-blue-600 pl-4">Who we are</h2>
+            <p class="text-gray-300 leading-relaxed mb-4 text-lg">Hexton Metallics is a premier technological firm specializing in the refinement of industrial raw materials and the development of next-generation metal alloys.</p>
+            <p class="text-gray-400">Our mission is to provide the global manufacturing sector with unmatched purity and reliable supply chains for critical elements used in aerospace, semiconductors, and energy sectors.</p>
+        </div>
+        <div class="glass p-10 rounded-lg">
+            <div class="text-5xl font-bold accent-blue mb-2">99.99%</div>
+            <div class="text-sm uppercase tracking-widest text-gray-500 mb-6">Standard Purity Level</div>
+            <div class="text-5xl font-bold accent-blue mb-2">24/7</div>
+            <div class="text-sm uppercase tracking-widest text-gray-500">Laboratory Monitoring</div>
+        </div>
+    </section>
+
+    <section id="services" class="bg-[#080808]">
+        <h2 class="text-center text-4xl font-bold mb-16 tracking-tight uppercase">Core Services</h2>
+        <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+            <div class="glass p-8 hover:border-blue-500 transition">
+                <h3 class="text-xl font-bold mb-4 accent-blue">Ore Valorization</h3>
+                <p class="text-sm text-gray-400">Advanced extraction methods to maximize yield from complex ore bodies with minimal environmental footprint.</p>
+            </div>
+            <div class="glass p-8 hover:border-blue-500 transition">
+                <h3 class="text-xl font-bold mb-4 accent-blue">Custom Alloying</h3>
+                <p class="text-sm text-gray-400">Engineering bespoke metallic compositions tailored to withstand extreme thermal and mechanical stress.</p>
+            </div>
+            <div class="glass p-8 hover:border-blue-500 transition">
+                <h3 class="text-xl font-bold mb-4 accent-blue">Protective Coating</h3>
+                <p class="text-sm text-gray-400">High-tech surface treatments and bevonatolás to enhance durability and conductivity of industrial components.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2 class="text-center text-4xl font-bold mb-16 tracking-tight uppercase">Specialized Elements</h2>
+        <div class="max-w-4xl mx-auto overflow-hidden rounded-xl border border-white/10">
+            <table class="w-full text-left border-collapse">
+                <thead class="bg-white/5 text-blue-400 uppercase text-xs tracking-widest">
+                    <tr>
+                        <th class="p-5">Element</th>
+                        <th class="p-5">Industrial Application</th>
+                        <th class="p-5 text-right">Standard Grade</th>
+                    </tr>
+                </thead>
+                <tbody class="text-gray-300">
+                    <tr class="border-b border-white/5">
+                        <td class="p-5 font-bold">Antimony (Sb)</td>
+                        <td class="p-5">Semiconductors, Flame Retardants</td>
+                        <td class="p-5 text-right">99.9%</td>
+                    </tr>
+                    <tr class="border-b border-white/5">
+                        <td class="p-5 font-bold">Hafnium (Hf)</td>
+                        <td class="p-5">Nuclear Controls, Superalloys</td>
+                        <td class="p-5 text-right">99.95%</td>
+                    </tr>
+                    <tr class="border-b border-white/5">
+                        <td class="p-5 font-bold">Scandium (Sc)</td>
+                        <td class="p-5">Aerospace Components</td>
+                        <td class="p-5 text-right">99.99%</td>
+                    </tr>
+                    <tr>
+                        <td class="p-5 font-bold">Germanium (Ge)</td>
+                        <td class="p-5">Infrared Optics, Solar Cells</td>
+                        <td class="p-5 text-right">99.999%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="process" class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center uppercase tracking-widest underline decoration-blue-600 underline-offset-8">Our Process</h2>
+        <div class="space-y-12">
+            <div class="flex gap-6">
+                <div class="text-4xl font-bold text-gray-800">01</div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Extraction & Analysis</h4>
+                    <p class="text-gray-400">Rigorous testing of raw materials to ensure baseline quality before the refinery process begins.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="text-4xl font-bold text-gray-800">02</div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Multistage Purification</h4>
+                    <p class="text-gray-400">Thermal and chemical processing in a controlled environment to reach 5N+ purity levels.</p>
+                </div>
+            </div>
+            <div class="flex gap-6">
+                <div class="text-4xl font-bold text-gray-800">03</div>
+                <div>
+                    <h4 class="font-bold text-xl mb-2">Certification & Delivery</h4>
+                    <p class="text-gray-400">Final quality assurance and global logistics handling with secure material tracking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="flex flex-col items-center justify-center text-center">
+        <h2 class="text-4xl font-bold mb-6 tracking-tighter">ESTABLISH CONNECTION</h2>
+        <p class="text-gray-400 mb-12 max-w-md">Our experts are ready to discuss your metallurgical requirements and supply chain needs.</p>
+        <div class="glass p-12 w-full max-w-xl">
+            <div class="text-sm uppercase tracking-widest text-gray-500 mb-2 font-bold">Inquiries</div>
+            <a href="mailto:deratk500@gmail.com" class="text-2xl md:text-3xl font-bold accent-blue hover:text-white transition">info@hextonmetallics.com</a>
+            <div class="mt-8 pt-8 border-t border-white/10 text-gray-500 text-xs">
+                MANAGING DIRECTOR: [YOUR NAME] <br>
+                HEXTON METALLICS LTD. &copy; 2026
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-600 text-xs uppercase tracking-widest border-t border-white/5">
+        Secure Communication Enabled | Hexton Internal Systems
+    </footer>
+
+</body>
+</html>
